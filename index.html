@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Solar Interactivo 3D</title>
+  <!-- Script oficial de Google Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+      background-color: #1f2937;
+      border-bottom: 1px solid #374151;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    model-viewer {
+      width: 100%;
+      flex: 1;
+      background-color: #111827;
+      --poster-color: transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modelo 3D: Sistema Solar</h1>
+  </header>
+
+  <!-- Etiqueta <model-viewer> reemplazada -->
+  <model-viewer src="sistema_solar.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-2" data-position="-15.082332936437526m 8.042073102330415m 2.1566520046615247m" data-normal="-0.6830494049527722m 0.6325609673995637m 0.36511660180850725m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">SOL</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="4.527253930344165m 5.266295521412188m 1.0504854622975845m" data-normal="-0.09382372883940411m 0.6297608710017126m 0.7711020381647518m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">JUPITER</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="-0.19404535739680062m 4.386072519542983m 0.23369039122653654m" data-normal="-0.41615913784986713m -0.4695960932276325m 0.7786469554357738m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">TIERRA</div>
+    </button><button class="Hotspot" slot="hotspot-8" data-position="12.026097154161608m 4.131605807164593m 0.30343211133819803m" data-normal="-0.3650886623171245m -0.6948692463161183m 0.6195700115173123m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">NEPTUNO</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+  </model-viewer>
+
+</body>
+</html>
